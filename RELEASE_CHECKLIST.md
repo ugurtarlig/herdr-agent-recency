@@ -50,21 +50,6 @@ herdr plugin list --plugin ugurtarlig.agent-recency
 - [ ] Confirm the repository appears on https://herdr.dev/plugins/ after the marketplace refresh window.
 - [ ] Create a GitHub release from tag `v0.1.0` if desired.
 
-## Migrate the author's existing local installation
-
-The current private development copy still uses `ugur.agent-recency`. Keep it
-active until the public repository has passed the clean-install smoke test.
-Then:
-
-1. Change the keybinding command in `~/.config/herdr/config.toml` to
-   `ugurtarlig.agent-recency.open`.
-2. Run `herdr server reload-config`.
-3. Confirm the new plugin opens from the existing keybinding.
-4. Disable or unlink `ugur.agent-recency` only after that confirmation.
-
-The namespace change creates a new plugin-state directory. Transcript-based
-recency is unaffected; only fallback Herdr event timestamps start fresh.
-
 ## Marketplace behavior
 
 Herdr discovers public GitHub repositories carrying the `herdr-plugin` topic.
