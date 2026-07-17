@@ -1,0 +1,29 @@
+id = "ugurtarlig.agent-recency"
+name = "Agent Recency"
+version = "0.1.0"
+min_herdr_version = "0.7.0"
+description = "Pick and focus Herdr agents sorted by their most recent activity"
+platforms = ["macos"]
+
+[[actions]]
+id = "open"
+title = "Open recent agents"
+command = ["python3", "agent_recency.py", "open"]
+
+[[events]]
+on = "pane.agent_detected"
+command = ["python3", "agent_recency.py", "event"]
+
+[[events]]
+on = "pane.agent_status_changed"
+command = ["python3", "agent_recency.py", "event"]
+
+[[events]]
+on = "pane.closed"
+command = ["python3", "agent_recency.py", "event"]
+
+[[panes]]
+id = "picker"
+title = "Recent agents"
+placement = "overlay"
+command = ["python3", "agent_recency.py", "picker"]
