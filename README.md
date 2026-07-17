@@ -23,6 +23,14 @@ It deliberately reads timestamps from meaningful JSONL transcript records. It
 does not sort by file modification time, because session files may be touched
 or rewritten without a real interaction.
 
+MRU (most recently used) switchers built on Herdr focus events, such as
+[herdr-recent-navigator](https://github.com/beyondlex/herdr-recent-navigator),
+answer a related but different question: which workspace, tab, or pane you
+focused last, tracked from install time onward. Agent Recency instead reads the
+agents' own transcripts, so it surfaces the latest real Codex or Claude
+interaction — including sessions that were never focused, and retroactively for
+activity from before the plugin was installed.
+
 ## Requirements
 
 - macOS

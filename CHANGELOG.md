@@ -7,6 +7,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- Document how transcript-based recency differs from focus-based MRU switchers
+  such as herdr-recent-navigator.
+
 ## [0.1.0] - 2026-07-17
 
 ### Added
